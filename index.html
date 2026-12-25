@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Answer Checker: verify AI claims before you trust them</title>
+<meta name="description" content="Free AI answer checker. Split any AI answer into claims, flag numbers and absolute words that need a source, run the opposite question test, score confidence and export a verification checklist.">
+<meta property="og:title" content="AI Answer Checker"><meta property="og:description" content="An AI yes is not proof. Check the claims first.">
+<link rel="stylesheet" href="css/styles.css"></head><body><div class="wrap">
+<header><div class="eyebrow">AI tool</div><h1>AI Answer Checker</h1>
+<p class="sub">AI answers sound confident even when they are wrong, and they agree with you more than they should. Paste an answer here: it splits into claims, flags the ones that need a source, gives you the opposite question for each, and scores how much trust the answer has earned.</p></header>
+<div class="grid">
+<section class="card"><h2>1. Paste the AI answer</h2><p class="hint">Runs fully in your browser. Your text is never uploaded.</p>
+<label for="input">AI answer text</label><textarea id="input" aria-label="AI answer text" style="min-height:200px"></textarea>
+<div class="row"><button class="primary" id="check">Check claims</button><button class="ghost" id="sample">Load sample</button></div>
+<label for="out">Verification checklist export</label><textarea id="out" readonly aria-label="Verification checklist"></textarea>
+<div class="row"><button class="primary" id="download">Download checklist</button><button class="ghost" id="copy">Copy</button></div>
+</section>
+<section class="card" aria-live="polite"><h2>2. Trust report</h2>
+<div class="score" id="score">0<small>/100</small></div><p class="verdict" id="verdict">Paste an answer and check it.</p>
+<div class="stats" id="stats"></div>
+<table><thead><tr><th>#</th><th>Claim</th><th>Risk</th><th>Flags and opposite test</th></tr></thead><tbody id="rows"></tbody></table>
+</section></div>
+<footer>Built by <a href="https://github.com/MisterYuvrajPathak">Yuvraj Pathak</a>, independent freelance developer. Vanilla JS, no build step, no sign-up.</footer>
+</div><script src="js/core.js"></script><script src="js/app.js"></script></body></html>
